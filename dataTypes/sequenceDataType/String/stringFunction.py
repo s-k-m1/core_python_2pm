@@ -40,9 +40,6 @@
 
 
 
-
-
-
 #2.=======Checking Methods (Return True/False):isalpha,isdigit,isalnum,isspace,islower,isupper========
 
 

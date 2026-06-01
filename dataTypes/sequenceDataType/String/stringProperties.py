@@ -22,10 +22,10 @@
 
 #2.====id:it  gives the memory address where the data(value) is located.
 
-name = "saroj"
+# name = "saroj"
 # rollNo = 5
 # weight = 55.5
-print(id(name))
+# print(id(name))
 # print(id(rollNo))
 # print(id(weight))
 
@@ -48,15 +48,49 @@ print(id(name))
 
 #5. input():
 
-#6.slicing():
+#6.=======================slicing():========================================
+'''
+Slicing:
+        process of accessing the parts(portions) of sequence data type(string,list,tuple,etc.)
+        syntax:
+        varName[start_index:end_index:step]   
 
+        Note: 
+        # end_index value is not included.
+        # By default, step = 1
+'''
+#====== +ve slicing ==========
 # name = "saroj"
-# result = id(name)
-# print(result)
+# address = "Bhaktapur"
+# # text = name[0:3]  
+# text = name[0::3]
+# print(text)
 
+# print(address[3:6])  #kta
 
+# book = "encyclopedia"  # output:"ncy","ope","nclop"
 
+#====== -ve slicing ==========
 # name = "saroj"
-# print(name[2])
-# print(name.index("r"))
-# print(len(name))
+# address = "Bhaktapur"
+# print(address[:4])
+
+
+# print(name[-3:-1])  #Output:
+# print(name[-3::])   #Output:
+
+# book = "encyclopedia"  # output:"ncy","ope","nclo","ncylo"
+
+
+# 5.Write a program to take a string from the user and print:
+#     Characters from index 2 to 6
+#     Characters from -5 to -1
+user = input("Enter any String: ")
+
+
+# 1.Write a program to take a string from the user and print the first character, second character, and last character using indexing.
+user = input("Enter any string: ")
+print(user[0])
+print(user[1])
+print(user[-1])
+

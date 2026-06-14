@@ -68,7 +68,7 @@ print(a, "\n", b, "\n", c, sep="")
 
 """
 ==========2. Sequence Data Type:==============
-    string, list, tuple,range
+    string, list, tuple
 """
 
 
@@ -78,3 +78,19 @@ print(a, "\n", b, "\n", c, sep="")
 # is_pay = False
 
 #==========4. null data type=====================
+
+
+
+
+# sequence data type
+# list, string,tuple
+
+# numeric data type
+# int(1,2,3),
+# float(55.55)
+
+# dictonary
+# sets
+# boolean
+# null
+

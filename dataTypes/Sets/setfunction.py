@@ -85,3 +85,9 @@
 # myset1 = {1,55.5,"Orange", "apple"} 
 # print(myset.difference(myset1))   #  {'Sita', 'ram'}
 # print(myset - myset1)
+
+
+# 10.=============symmetric Difference====================
+# myset = {1, 55.5,"ram", "Sita"}
+# myset1 = {1,55.5,"Orange", "apple"} 
+# print(myset.symmetric_difference(myset1))  #Output:{'apple', 'Sita', 'ram', 'Orange'}    #(AUB)-(A∩B)

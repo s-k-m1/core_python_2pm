@@ -2,6 +2,7 @@
 # a = 5
 # b= 0
 # # print(a/b)
+# print("hello ")
 # print(a)
 
 
@@ -9,7 +10,8 @@
 #fields that python mainly used for:
 #machine learning
 #data science(numpy,tensor)
-#web development(django)
+#web development(django,flask)
+
 
 #comment in python:comment is the feature in python that ignore the execution of code as whole line.
 #=====================two ways to comment code in python==============================
@@ -17,6 +19,9 @@
 # example:
 # a = 5
 # print(a)
+# 
+
+""""""
 
 #shortcut key to comment in python is: (ctrl+/)
 
@@ -69,7 +74,21 @@ print(b)
 # print(collegeName)
 # print(restaurantName)
 
-
 # place = "kathmandu"
 # capital = "lalitput"
+
+# a = "pani"
+# b = "salt"
+# c = b  #salt
+# b = a
+# a = c
+# print("a is :", a)
+# print("b is:", b)
+
+
+# restaurantName = "Xavier college"
+# collegeName = "chiya khaja ghar"
+
+
+
 

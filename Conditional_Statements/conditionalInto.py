@@ -238,6 +238,6 @@ Q2. Take email and password from user.
 # print("hello")
 
 
-for i in [1,2,3,4,5]:
-    if i%2==0:
-        break
+# for i in [1,2,3,4,5]:
+#     if i%2==0:
+#         break

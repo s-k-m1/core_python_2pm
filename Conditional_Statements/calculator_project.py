@@ -1,6 +1,4 @@
 # ================using if-elif-else==================
-
-
 # num1 = float(input("Enter your first Number"))
 # num2 = float(input("Enter your Second Number"))
 # operator = input("Enter your Operator(+,-,*,/)")
@@ -23,7 +21,10 @@
 # else:
 #     print("Invalid operator.")
     
-    
+
+
+
+
 # # ===============using if==============
 # num1 = float(input("Enter first number: "))
 # num2 = float(input("Enter second number: "))

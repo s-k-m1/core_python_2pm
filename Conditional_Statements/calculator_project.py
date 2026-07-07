@@ -24,7 +24,6 @@
 
 
 
-
 # # ===============using if==============
 # num1 = float(input("Enter first number: "))
 # num2 = float(input("Enter second number: "))
@@ -44,4 +43,7 @@
 #         print("the division is :", num1 - num2)
 #     else:
 #         print("Cannot divide by zero.")
-        
+
+
+
+

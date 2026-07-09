@@ -30,8 +30,12 @@ function_name()  # function call
 # greet()
 
 # Example-2 :passing parameter and arguments.
-def add(a,b):
-    print(a+b)
-add(2,2)
+# def add(a,b):
+#     print(a+b)
+# add(2,2)
+
+# 3. Lambda Function:
+#4. Recursive Function:
+
 
 

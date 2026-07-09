@@ -222,12 +222,8 @@ Q2. Take email and password from user.
 # for i in range(0,51,2):
 #     print(i)
 
-
-
 # for i in range(1,50,2):
 #     print(i)
-
-
 
 
 # for i in [1,2,3]:

@@ -1,0 +1,66 @@
+""" 
+    4. Recursive Function(Recursion):
+        #When a function call itself again and agian is known as recursive function.
+
+
+        #syntax:
+
+        #Function Defintion
+        def functionName():
+            #block of code 
+            functionName()          #function that call itself(ie. Recursion)
+        
+            
+
+        #Function Calling
+        functionName()
+"""
+# def stair(n):
+#     if n == 0:
+#         print("You reached the ground ")
+#         return
+#     print("to reach the stair",n, "we must  take stair",(n-1))
+#     stair(n-1)
+
+# stair(5)
+
+
+# write  a program to find the factorial of a number using recursive function.
+# n* factorial(n-1)
+# def factorial(n):
+#     if n == 0:
+#         return 1
+#     return n* factorial(n-1)
+# user = int(input("Enter a number: "))
+# print("the factorial of",user, "is: ", factorial(user))
+
+
+
+
+# WAp to find the sum of natural numbers
+
+# reverse the below given string:
+
+#Method-1
+string = "Kathmandu" 
+def reverse_string(text):
+    if text == "":
+        return ""
+    return text[-1] + reverse_string(text[:-1])
+
+string = "Kathmandu"
+
+print("Normal:", string)
+print("Reversed String:", reverse_string(string))
+
+# #method-2
+# string = "Kathmandu"
+
+# def reverse(index):
+#     if index < 0:
+#         return
+#     print(string[index], end="")
+#     reverse(index - 1)
+
+# reverse(len(string) - 1
+

@@ -77,9 +77,6 @@ Eligible
 
 
 
-
-
-
 # def reverse_string(text):
 #     if len(text) == 0:        
 #         return text
@@ -94,31 +91,6 @@ Eligible
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 check_eligibility = lambda age: "Eligible" if age >= 18 else "Not Eligible"
 
 age = int(input("Enter your age: "))
@@ -128,3 +100,21 @@ result = check_eligibility(age)
 print("Result:", result)
 
 
+#1. Bank Withdrawal Create a function withdraw(balance, amount) that allows withdrawal only if the balance is sufficient.1
+#2. Shopping Discount (Lambda) Use a lambda function to apply a 15% discount if the purchase amount is Rs. 1000 or more.
+
+"""
+3. Employee Salary
+Write a function salary(basic) that calculates:
+HRA = 20% of basic
+DA = 10% of basic
+Return the total salary.
+
+
+5.Electricity Bill
+
+Write a function bill(units):
+First 100 units → Rs. 5/unit
+Next 100 units → Rs. 8/unit
+Above 200 units → Rs. 10/unit
+"""
